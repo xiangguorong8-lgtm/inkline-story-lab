@@ -7,7 +7,7 @@ const profile = {
   description:
     'Developmental editor for Chinese & English web fiction. I diagnose where readers leave, rebuild 30-chapter arcs, and package bilingual samples.',
   location: 'Remote · EN / 中文',
-  url: 'https://xiangguorong8-lgtm.github.io/inkline-story-lab/'
+  url: 'https://xiangguorong8-lgtm.github.io/inkline-story-lab/en/'
 };
 
 (async () => {

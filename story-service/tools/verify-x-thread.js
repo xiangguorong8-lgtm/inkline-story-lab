@@ -2,6 +2,10 @@ const { chromium } = require(
   'C:/Users/Administrator/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright'
 );
 
+const targetUrl =
+  process.argv[2] || 'https://x.com/xiangyuanyong19/status/2130013374213984339';
+const phrase = process.argv[3] || 'Free worksheet: 20 questions';
+
 (async () => {
   const context = await chromium.launchPersistentContext(
     'E:/360MoveData/Users/Administrator/Documents/ChatGPT/天衣居士/chrome-x-profile',
@@ -25,7 +29,7 @@ const { chromium } = require(
       } catch {}
     });
 
-    await page.goto('https://x.com/xiangyuanyong19/status/2130013374213984339', {
+    await page.goto(targetUrl, {
       waitUntil: 'domcontentloaded',
       timeout: 60000
     });
@@ -39,10 +43,10 @@ const { chromium } = require(
       url: page.url(),
       articleCount: await page.locator('article').count(),
       parentPostVisible: text.includes('Most web novels'),
-      replyVisible: text.includes('Free worksheet: 20 questions'),
+      replyVisible: text.includes(phrase),
       statusLinks,
       tweetDetailPhraseFound: jsonResponses.some(item =>
-        item.body.includes('Free worksheet: 20 questions')
+        item.body.includes(phrase)
       )
     }, null, 2));
   } finally {

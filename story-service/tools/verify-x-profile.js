@@ -46,6 +46,12 @@ const { chromium } = require(
         .map(node => getComputedStyle(node).backgroundImage)
         .filter(value => value && value !== 'none' && /banner|profile_banners/i.test(value))
     );
+    const profileLinks = await page.locator('a').evaluateAll(nodes =>
+      nodes
+        .map(node => ({ text: (node.innerText || '').trim(), href: node.href }))
+        .filter(node => /github|inkline/i.test(`${node.text} ${node.href}`))
+        .slice(0, 10)
+    );
     await page.screenshot({
       path: 'E:/360MoveData/Users/Administrator/Documents/ChatGPT/天衣居士/story-service/x-brand/profile-live.png',
       fullPage: false
@@ -55,6 +61,8 @@ const { chromium } = require(
       displayName: text.includes('Inkline Story Lab'),
       bio: text.includes('Developmental editor for Chinese'),
       website: text.includes('inkline-story-'),
+      websiteLink: await page.locator('a[href*="inkline-story-lab/en"]').count(),
+      profileLinks,
       profileBannerUrl: findBannerUrl(userApiJson),
       bannerImages: images.filter(url => /profile_banners/i.test(url)),
       bannerBackgrounds: [...new Set(bannerBackgrounds)].slice(0, 5),

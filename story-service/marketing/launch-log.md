@@ -8,6 +8,18 @@
 - 帖子：https://x.com/xiangyuanyong19/status/2130013374213984339
 - 状态：已发布并确认出现在账号时间线
 - 备注：账号仍处于 X 的 graduated access 阶段，搜索曝光和非互关私信可能受限。
+- 跟进帖：https://x.com/xiangyuanyong19/status/2130020616132796512
+
+### 同日晚间调整
+
+- 显示名称更新为 `Inkline Story Lab`。
+- 简介更新为中英网文诊断与追读节点分析。
+- 地区更新为 `Remote · EN / 中文`。
+- 网站改为英文获客页：https://xiangguorong8-lgtm.github.io/inkline-story-lab/en/
+- 品牌头像已上传。
+- 免费诊断清单：https://xiangguorong8-lgtm.github.io/inkline-story-lab/story-audit-checklist.html
+- 英文服务页：https://xiangguorong8-lgtm.github.io/inkline-story-lab/en/
+- 社区专业回复：https://x.com/xiangyuanyong19/status/2130024289852424637
 
 ### 发布内容
 
