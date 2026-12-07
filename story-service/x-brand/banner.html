@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <style>
+      * { box-sizing: border-box; }
+      html, body {
+        width: 1500px;
+        height: 500px;
+        margin: 0;
+        overflow: hidden;
+      }
+      body {
+        position: relative;
+        padding: 72px 86px;
+        color: #f7f0e3;
+        background:
+          radial-gradient(circle at 82% 18%, rgba(193, 151, 80, 0.2), transparent 26%),
+          linear-gradient(120deg, #0d2c26 0%, #153e35 62%, #1f4d41 100%);
+        font-family: "Microsoft YaHei", sans-serif;
+      }
+      .lines {
+        position: absolute;
+        inset: 0;
+        opacity: 0.14;
+        background-image:
+          linear-gradient(rgba(247, 240, 227, 0.28) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(247, 240, 227, 0.28) 1px, transparent 1px);
+        background-size: 62px 62px;
+        mask-image: linear-gradient(to right, transparent 45%, black);
+      }
+      .brush {
+        position: absolute;
+        right: 74px;
+        bottom: -110px;
+        width: 500px;
+        height: 500px;
+        border: 2px solid rgba(209, 172, 107, 0.38);
+        border-radius: 46% 54% 62% 38% / 40% 39% 61% 60%;
+        transform: rotate(-18deg);
+      }
+      .brush::after {
+        position: absolute;
+        inset: 48px;
+        content: "";
+        border: 1px solid rgba(247, 240, 227, 0.16);
+        border-radius: 54% 46% 38% 62% / 55% 61% 39% 45%;
+      }
+      .eyebrow {
+        margin: 0 0 30px;
+        color: #d1ad70;
+        font-family: Georgia, serif;
+        font-size: 17px;
+        font-weight: 700;
+        letter-spacing: 0.26em;
+      }
+      h1 {
+        max-width: 940px;
+        margin: 0;
+        font-family: "STSong", "Songti SC", Georgia, serif;
+        font-size: 88px;
+        font-weight: 600;
+        line-height: 1.08;
+        letter-spacing: -0.045em;
+      }
+      h1 span { color: #d1ad70; }
+      .sub {
+        margin: 34px 0 0;
+        color: rgba(247, 240, 227, 0.66);
+        font-size: 20px;
+        letter-spacing: 0.08em;
+      }
+      .footer {
+        position: absolute;
+        right: 86px;
+        bottom: 54px;
+        color: rgba(247, 240, 227, 0.48);
+        font-family: Georgia, serif;
+        font-size: 13px;
+        letter-spacing: 0.08em;
+      }
+      .seal {
+        position: absolute;
+        top: 64px;
+        right: 88px;
+        display: grid;
+        place-items: center;
+        width: 78px;
+        height: 78px;
+        color: #f7f0e3;
+        background: #a84638;
+        border-radius: 5px;
+        font-family: "STSong", "Songti SC", serif;
+        font-size: 34px;
+        transform: rotate(4deg);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="lines"></div>
+    <div class="brush"></div>
+    <div class="seal">墨</div>
+    <p class="eyebrow">INKLINE STORY LAB</p>
+    <h1>让断稿，重新<br>拥有<span>下一章。</span></h1>
+    <p class="sub">网文诊断 · 30章结构重构 · 中英双语试读</p>
+    <div class="footer">story diagnosis for writers who need a next move</div>
+  </body>
+</html>
