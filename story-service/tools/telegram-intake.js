@@ -82,6 +82,9 @@ const menu = {
     [
       { text: '出海试读 ¥1999', callback_data: 'offer:global' },
       { text: '交付流程', callback_data: 'process' }
+    ],
+    [
+      { text: '免费诊断 / Free audit', callback_data: 'audit' }
     ]
   ]
 };
@@ -95,6 +98,9 @@ const menuEn = {
     [
       { text: 'English sample · ¥1999', callback_data: 'offer:global' },
       { text: 'How it works', callback_data: 'process' }
+    ],
+    [
+      { text: 'Free story audit', callback_data: 'audit' }
     ]
   ]
 };
@@ -155,6 +161,30 @@ You receive eight title directions, three blurbs, 20 platform tags, a 3,000-word
 Original or authorized work only.`
 };
 
+const auditZh = `免费单点诊断
+
+先回答这5个问题：
+1. 第一章改变了主角的什么处境？
+2. 主角最想得到什么？
+3. 她/他若失败，会失去什么？
+4. 哪个选择已经无法撤回？
+5. 下一章必须解决的新问题是什么？
+
+把第一章和最新章各1000字、题材、目标平台一起发来。
+我会指出一个最具体的结构问题，不收费，也不要求先加联系方式。`;
+
+const auditEn = `Free one-point story audit
+
+Answer these five questions:
+1. What changes in the protagonist's situation in chapter 1?
+2. What does the protagonist want?
+3. What is lost if they fail?
+4. Which choice is now irreversible?
+5. What new question forces the next chapter?
+
+Send the first and latest chapter (about 1,000 words each), genre, and target platform.
+I will return one concrete structural problem. No payment or email list required.`;
+
 async function call(method, body) {
   const response = await fetch(`${api}/${method}`, {
     method: 'POST',
@@ -207,6 +237,16 @@ No promises of acceptance, ranking, traffic, or income. Pirated and unauthorized
       return;
     }
 
+    if (query.data === 'audit') {
+      await call('answerCallbackQuery', { callback_query_id: query.id });
+      await call('sendMessage', {
+        chat_id: query.message.chat.id,
+        text: english ? auditEn : auditZh,
+        reply_markup: english ? menuEn : menu
+      });
+      return;
+    }
+
     const offerKey = String(query.data).replace('offer:', '');
     await call('answerCallbackQuery', { callback_query_id: query.id });
     await call('sendMessage', {
@@ -245,6 +285,15 @@ Never send passwords, identity documents, payment details, or platform credentia
 — 期望完成时间
 
 请勿发送身份证、银行卡、平台密码等敏感信息。`,
+      reply_markup: english ? menuEn : menu
+    });
+    return;
+  }
+
+  if (text === '/audit') {
+    await call('sendMessage', {
+      chat_id: message.chat.id,
+      text: english ? auditEn : auditZh,
       reply_markup: english ? menuEn : menu
     });
     return;
