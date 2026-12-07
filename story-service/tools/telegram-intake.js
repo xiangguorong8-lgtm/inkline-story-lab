@@ -5,6 +5,42 @@ const root = path.resolve(__dirname, '..');
 const envPath = path.join(root, '.env');
 const leadsDir = path.join(root, 'leads');
 const leadsPath = path.join(leadsDir, 'leads.jsonl');
+const lockPath = path.join(root, 'leads', 'bot.pid');
+let lockFd = null;
+
+function acquireLock() {
+  fs.mkdirSync(leadsDir, { recursive: true });
+  for (let attempt = 0; attempt < 2; attempt += 1) {
+    try {
+      lockFd = fs.openSync(lockPath, 'wx');
+      fs.writeFileSync(lockFd, String(process.pid), 'utf8');
+      return;
+    } catch (error) {
+      if (error.code !== 'EEXIST') throw error;
+      const oldPid = Number(fs.readFileSync(lockPath, 'utf8').trim());
+      try {
+        if (oldPid) process.kill(oldPid, 0);
+        console.log(`Telegram intake bot is already running as PID ${oldPid}.`);
+        process.exit(0);
+      } catch (killError) {
+        if (killError.code !== 'ESRCH') throw killError;
+        fs.unlinkSync(lockPath);
+      }
+    }
+  }
+  throw new Error('Unable to acquire the Telegram bot lock.');
+}
+
+function releaseLock() {
+  if (lockFd !== null) {
+    try {
+      fs.closeSync(lockFd);
+      fs.unlinkSync(lockPath);
+    } catch {
+      // Best-effort cleanup during shutdown.
+    }
+  }
+}
 
 function loadEnv() {
   if (!fs.existsSync(envPath)) return;
@@ -21,12 +57,18 @@ function loadEnv() {
 }
 
 loadEnv();
+acquireLock();
 
 const token = process.env.TELEGRAM_BOT_TOKEN;
 if (!token) {
   console.error('缺少 TELEGRAM_BOT_TOKEN。请先创建 .env。');
+  releaseLock();
   process.exit(1);
 }
+
+process.on('exit', releaseLock);
+process.on('SIGINT', () => process.exit(130));
+process.on('SIGTERM', () => process.exit(143));
 
 const api = `https://api.telegram.org/bot${token}`;
 let offset = 0;
