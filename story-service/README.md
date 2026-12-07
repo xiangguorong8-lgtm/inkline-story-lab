@@ -2,6 +2,10 @@
 
 面向网文作者、短剧团队和小型内容机构的诊断、续写与出海包装服务。
 
+固定页面：https://xiangguorong8-lgtm.github.io/inkline-story-lab/
+
+Telegram：https://t.me/InklineStoryBot
+
 ## 当前产品
 
 1. **首章急救**：199元。适合已有梗概但开篇留不住人的作者。
@@ -28,7 +32,7 @@ node tools/serve.js
 .\tools\cloudflared.exe tunnel --url http://127.0.0.1:8080 --protocol http2 --no-autoupdate
 ```
 
-命令会输出一个 `trycloudflare.com` 临时网址。该网址用于测试，不保证长期在线；正式获客请使用 GitHub Pages 或其他固定托管。
+命令会输出一个 `trycloudflare.com` 临时网址。正式固定页面已经使用 GitHub Pages，不依赖本机开机状态。
 
 ## 接通 Telegram
 

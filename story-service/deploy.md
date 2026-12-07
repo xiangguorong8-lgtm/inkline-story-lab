@@ -1,12 +1,15 @@
-# 永久上线路径
+# 上线状态
 
-页面目前可通过临时 Cloudflare Tunnel 预览。长期获客建议使用 GitHub Pages：
+页面已发布：
 
-1. 安装 GitHub CLI：`winget install --id GitHub.cli -e`。
-2. 登录：`gh auth login`，选择 GitHub.com 和浏览器登录。
-3. 在当前项目根目录创建公开仓库。
-4. 推送 `main` 分支。
-5. 仓库 Settings → Pages → Source 选择 `GitHub Actions`。
-6. 工作流会发布 `story-service/site` 目录。
+https://xiangguorong8-lgtm.github.io/inkline-story-lab/
+
+仓库：
+
+https://github.com/xiangguorong8-lgtm/inkline-story-lab
+
+## 后续更新
+
+修改 `story-service/site` 后提交并推送到 `main`，GitHub Actions 会自动发布。
 
 不要将 `.env`、客户资料、Chrome 登录目录或未公开稿件提交到公开仓库。
