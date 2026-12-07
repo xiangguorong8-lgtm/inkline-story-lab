@@ -1,0 +1,10 @@
+{
+  "name": "inkline-story-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Productized web-fiction diagnosis, continuation, and overseas pitch service.",
+  "scripts": {
+    "serve": "node tools/serve.js",
+    "telegram": "node tools/telegram-intake.js"
+  }
+}

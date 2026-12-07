@@ -1,0 +1,28 @@
+# Browser profiles and temporary account data
+chrome-auth-temp/
+chrome-auto-profile/
+chrome-linked-profile/
+chrome-localstorage-copy/
+chrome-publish-profile/
+chrome-pw-profile/
+chrome-cookies-copy
+chrome-history-copy
+public-novel.html
+/tools/
+
+# Private manuscripts and working notes
+连载稿/
+2000
+
+# Runtime data
+story-service/leads/
+story-service/.env
+story-service/node_modules/
+story-service/tools/cloudflared.exe
+story-service/qa/
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
