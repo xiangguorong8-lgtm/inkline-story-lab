@@ -86,6 +86,19 @@ const menu = {
   ]
 };
 
+const menuEn = {
+  inline_keyboard: [
+    [
+      { text: 'First chapter · ¥199', callback_data: 'offer:first' },
+      { text: '30-chapter rescue · ¥899', callback_data: 'offer:rescue' }
+    ],
+    [
+      { text: 'English sample · ¥1999', callback_data: 'offer:global' },
+      { text: 'How it works', callback_data: 'process' }
+    ]
+  ]
+};
+
 const offers = {
   first: `首章急救 · ¥199
 
@@ -112,6 +125,34 @@ const offers = {
 交付：8个英文书名、3版英文简介、20个平台标签、3000词英文试读、文化名词处理说明。
 
 只接原创或有明确授权的作品。`
+};
+
+const offersEn = {
+  first: `First-Chapter Triage · ¥199
+
+For openings that explain the world before creating a reason to keep reading.
+
+You receive a one-page diagnosis, three opening strategies, one 300–500 word rewrite sample, and five chapter-end hooks.
+
+Send:
+1. genre;
+2. current word count;
+3. target platform;
+4. the two biggest problems in chapter 1.`,
+  rescue: `30-Chapter Rescue · ¥899
+
+For drafts with potential but a scattered middle, unstable motives, or update fatigue.
+
+You receive a 30-chapter structural map, character motive and secret sheet, continuity ledger, three pivotal scene rewrites, and 15 hooks.
+
+Send the first three chapters or a 10,000-word sample, plus a current outline and your three biggest problems.`,
+  global: `English Sample Pack · ¥1,999
+
+For original Chinese fantasy, political, or mystery fiction testing an English readership.
+
+You receive eight title directions, three blurbs, 20 platform tags, a 3,000-word English sample, and cultural terminology notes.
+
+Original or authorized work only.`
 };
 
 async function call(method, body) {
@@ -141,11 +182,19 @@ function saveLead(message, text) {
 async function handleUpdate(update) {
   if (update.callback_query) {
     const query = update.callback_query;
+    const english = !String(query.from?.language_code || '').startsWith('zh');
     if (query.data === 'process') {
       await call('answerCallbackQuery', { callback_query_id: query.id });
       await call('sendMessage', {
         chat_id: query.message.chat.id,
-        text: `流程：
+        text: english ? `How it works:
+
+1. Send a sample chapter and your main problems.
+2. I reply within 48 hours on fit.
+3. A 50% deposit reserves the slot.
+4. Review staged work; receive final files after the balance is paid.
+
+No promises of acceptance, ranking, traffic, or income. Pirated and unauthorized work is rejected.` : `流程：
 
 1. 提交样章与问题；
 2. 48小时内回复是否适合接单；
@@ -153,7 +202,7 @@ async function handleUpdate(update) {
 4. 阶段交付，尾款结清后交付源文件。
 
 不承诺签约、榜单、流量或收益，也不接盗版续写和无授权商用项目。`,
-        reply_markup: menu
+        reply_markup: english ? menuEn : menu
       });
       return;
     }
@@ -162,8 +211,8 @@ async function handleUpdate(update) {
     await call('answerCallbackQuery', { callback_query_id: query.id });
     await call('sendMessage', {
       chat_id: query.message.chat.id,
-      text: offers[offerKey] || '请选择一个服务。',
-      reply_markup: menu
+      text: (english ? offersEn[offerKey] : offers[offerKey]) || (english ? 'Choose a service.' : '请选择一个服务。'),
+      reply_markup: english ? menuEn : menu
     });
     return;
   }
@@ -171,11 +220,22 @@ async function handleUpdate(update) {
   const message = update.message;
   if (!message?.text) return;
   const text = message.text.trim();
+  const english = !String(message.from?.language_code || '').startsWith('zh');
 
   if (text === '/start' || text === '/services') {
     await call('sendMessage', {
       chat_id: message.chat.id,
-      text: `欢迎来到墨澜故事工坊。
+      text: english ? `Welcome to Inkline Story Lab.
+
+We diagnose where serialized fiction loses momentum, rebuild 30-chapter arcs, and prepare English sample chapters.
+
+Send:
+— genre and target platform
+— current word count
+— your three biggest problems
+— desired delivery date
+
+Never send passwords, identity documents, payment details, or platform credentials.` : `欢迎来到墨澜故事工坊。
 
 先选一个最接近你的问题。也可以直接发送项目概况：
 
@@ -185,7 +245,7 @@ async function handleUpdate(update) {
 — 期望完成时间
 
 请勿发送身份证、银行卡、平台密码等敏感信息。`,
-      reply_markup: menu
+      reply_markup: english ? menuEn : menu
     });
     return;
   }
@@ -193,7 +253,7 @@ async function handleUpdate(update) {
   if (text === '/privacy') {
     await call('sendMessage', {
       chat_id: message.chat.id,
-      text: '你发送的项目信息仅保存在本机 leads.jsonl 中，用于回复本次咨询。请勿提交账号密码、证件或支付信息。'
+      text: english ? 'Your project information is stored only on the local machine in leads.jsonl and is used to answer this inquiry. Do not submit passwords, identity documents, or payment information.' : '你发送的项目信息仅保存在本机 leads.jsonl 中，用于回复本次咨询。请勿提交账号密码、证件或支付信息。'
     });
     return;
   }
@@ -201,8 +261,8 @@ async function handleUpdate(update) {
   saveLead(message, text);
   await call('sendMessage', {
     chat_id: message.chat.id,
-    text: '已收到项目信息。我会先判断作品是否适合该项目，再给出交付范围与报价；正式接单前不会要求支付全款。',
-    reply_markup: menu
+    text: english ? 'Your project details have been received. I will first assess fit, then send the scope and quote. Full payment is never requested before a written scope is agreed.' : '已收到项目信息。我会先判断作品是否适合该项目，再给出交付范围与报价；正式接单前不会要求支付全款。',
+    reply_markup: english ? menuEn : menu
   });
 }
 
