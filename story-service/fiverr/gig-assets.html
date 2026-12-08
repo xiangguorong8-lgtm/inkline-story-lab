@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fiverr Gig Assets</title>
+    <style>
+      :root {
+        --ink: #19211d;
+        --paper: #f6f0e5;
+        --green: #194f42;
+        --gold: #c49b55;
+        --red: #8f3e35;
+        --line: rgba(25, 33, 29, 0.16);
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; background: #222; }
+      body { font-family: Georgia, "Times New Roman", serif; color: var(--ink); }
+      .slide {
+        position: relative;
+        width: 1280px;
+        height: 769px;
+        margin: 24px auto;
+        padding: 76px 88px;
+        overflow: hidden;
+        background:
+          radial-gradient(circle at 92% 8%, rgba(196,155,85,.26), transparent 28%),
+          linear-gradient(135deg, #fffaf0 0%, var(--paper) 56%, #e9dcc7 100%);
+      }
+      .slide::after {
+        content: "";
+        position: absolute;
+        inset: 24px;
+        border: 1px solid rgba(25,79,66,.25);
+        pointer-events: none;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 54px;
+        font-family: Arial, sans-serif;
+        font-weight: 800;
+        letter-spacing: .18em;
+        color: var(--green);
+      }
+      .mark {
+        display: grid;
+        place-items: center;
+        width: 54px;
+        height: 54px;
+        border: 2px solid var(--green);
+        border-radius: 50%;
+        font-family: Georgia, serif;
+        font-size: 26px;
+        letter-spacing: 0;
+      }
+      .eyebrow {
+        margin: 0 0 18px;
+        color: var(--red);
+        font-family: Arial, sans-serif;
+        font-size: 18px;
+        font-weight: 800;
+        letter-spacing: .17em;
+      }
+      h1 {
+        max-width: 1040px;
+        margin: 0;
+        font-size: 72px;
+        line-height: 1.02;
+        font-weight: 500;
+        letter-spacing: -.035em;
+      }
+      h1 em { color: var(--green); }
+      .lede {
+        max-width: 910px;
+        margin: 32px 0 0;
+        color: rgba(25,33,29,.72);
+        font-family: Arial, sans-serif;
+        font-size: 27px;
+        line-height: 1.45;
+      }
+      .footer {
+        position: absolute;
+        left: 88px;
+        right: 88px;
+        bottom: 62px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        padding-top: 22px;
+        border-top: 1px solid var(--line);
+        font-family: Arial, sans-serif;
+      }
+      .footer strong { color: var(--green); font-size: 20px; letter-spacing: .08em; }
+      .footer span { color: rgba(25,33,29,.55); font-size: 18px; }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+        margin-top: 58px;
+      }
+      .card {
+        min-height: 300px;
+        padding: 28px;
+        border: 1px solid var(--line);
+        background: rgba(255,255,255,.45);
+      }
+      .card b {
+        display: block;
+        margin-bottom: 20px;
+        color: var(--red);
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+        letter-spacing: .14em;
+      }
+      .card h2 { margin: 0 0 16px; font-size: 31px; font-weight: 500; }
+      .card p { margin: 0; font-family: Arial, sans-serif; font-size: 20px; line-height: 1.45; color: rgba(25,33,29,.7); }
+      .compare {
+        display: grid;
+        grid-template-columns: 1fr 80px 1fr;
+        gap: 28px;
+        align-items: center;
+        margin-top: 54px;
+      }
+      .quote {
+        min-height: 265px;
+        padding: 30px;
+        border: 1px solid var(--line);
+        background: rgba(255,255,255,.5);
+        font-size: 28px;
+        line-height: 1.45;
+      }
+      .quote.bad { color: rgba(25,33,29,.58); }
+      .quote.good { border-color: rgba(25,79,66,.45); background: rgba(255,255,255,.75); }
+      .arrow { text-align: center; color: var(--gold); font-size: 44px; }
+      .label {
+        display: inline-block;
+        margin-bottom: 22px;
+        padding: 7px 12px;
+        background: var(--green);
+        color: white;
+        font-family: Arial, sans-serif;
+        font-size: 15px;
+        font-weight: 700;
+        letter-spacing: .1em;
+      }
+      .bad .label { background: rgba(25,33,29,.48); }
+    </style>
+  </head>
+  <body>
+    <section class="slide" id="slide-1">
+      <div class="brand"><span class="mark">墨</span><span>INKLINE STORY LAB</span></div>
+      <p class="eyebrow">XIANXIA · WUXIA · LITRPG · ROYAL ROAD</p>
+      <h1>Find why readers leave<br><em>before chapter five.</em></h1>
+      <p class="lede">A focused chapter-drop diagnosis for serialized fiction. Identify the broken promise, the passive decision, and the three repairs to test next.</p>
+      <div class="footer"><strong>CHAPTER DROP AUDIT</strong><span>No ranking, sales, or acceptance guarantees.</span></div>
+    </section>
+
+    <section class="slide" id="slide-2">
+      <div class="brand"><span class="mark">墨</span><span>INKLINE STORY LAB</span></div>
+      <p class="eyebrow">WHAT YOU RECEIVE</p>
+      <h1>A diagnosis you can<br><em>actually revise from.</em></h1>
+      <div class="grid">
+        <article class="card"><b>01 / DIAGNOSE</b><h2>Drop-off map</h2><p>See which chapter loses momentum and what kind of promise breaks.</p></article>
+        <article class="card"><b>02 / PRIORITIZE</b><h2>Three repairs</h2><p>Stop rewriting everything. Fix the structural breaks with the highest impact first.</p></article>
+        <article class="card"><b>03 / CONTINUE</b><h2>Future hooks</h2><p>Build chapter endings from consequences, not a rotating supply of random threats.</p></article>
+      </div>
+      <div class="footer"><strong>CLEAR SCOPE · FIXED DELIVERABLES</strong><span>Structural diagnosis, not line editing.</span></div>
+    </section>
+
+    <section class="slide" id="slide-3">
+      <div class="brand"><span class="mark">墨</span><span>INKLINE STORY LAB</span></div>
+      <p class="eyebrow">BEFORE / AFTER</p>
+      <h1>Information is not<br><em>a turning point.</em></h1>
+      <div class="compare">
+        <div class="quote bad"><span class="label">FLAT</span><br>She learns that the enemy has a list. She hides it and waits for the next warning.</div>
+        <div class="arrow">→</div>
+        <div class="quote good"><span class="label">CHANGED</span><br>Her brother is on the list. She erases his name and falsely accuses the only official who can prove the record is real.</div>
+      </div>
+      <div class="footer"><strong>CHOICE CREATES CONSEQUENCE</strong><span>Consequence creates the next chapter.</span></div>
+    </section>
+  </body>
+</html>
