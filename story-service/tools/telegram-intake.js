@@ -76,11 +76,11 @@ let offset = 0;
 const menu = {
   inline_keyboard: [
     [
-      { text: '首章急救 ¥199', callback_data: 'offer:first' },
-      { text: '30章抢救 ¥899', callback_data: 'offer:rescue' }
+      { text: '前5章流失诊断 ¥499', callback_data: 'offer:chapter5' },
+      { text: '10章追踪审计 ¥999', callback_data: 'offer:chapter10' }
     ],
     [
-      { text: '出海试读 ¥1999', callback_data: 'offer:global' },
+      { text: '30章结构重构 ¥2,999', callback_data: 'offer:rebuild' },
       { text: '交付流程', callback_data: 'process' }
     ],
     [
@@ -92,11 +92,11 @@ const menu = {
 const menuEn = {
   inline_keyboard: [
     [
-      { text: 'First chapter · ¥199', callback_data: 'offer:first' },
-      { text: '30-chapter rescue · ¥899', callback_data: 'offer:rescue' }
+      { text: 'Chapter Drop Audit · $99', callback_data: 'offer:chapter5' },
+      { text: '10-chapter Audit · $199', callback_data: 'offer:chapter10' }
     ],
     [
-      { text: 'English sample · ¥1999', callback_data: 'offer:global' },
+      { text: '30-chapter Rebuild · $499', callback_data: 'offer:rebuild' },
       { text: 'How it works', callback_data: 'process' }
     ],
     [
@@ -106,59 +106,69 @@ const menuEn = {
 };
 
 const offers = {
-  first: `首章急救 · ¥199
+  chapter5: `前5章读者流失诊断 · ¥499
 
-适合：第一章留不住人、主角目标模糊、章尾没有追读钩子。
+首批5单优惠，之后恢复为 ¥799。
 
-交付：一页诊断、3个开篇改法、1个改写示范、5个章尾钩子。48小时内交付。
+适合：前三至五章有人点开却留不住，或你知道“哪里慢了”，却不知道先改哪一处。
+
+交付：逐章流失判断、目标/阻力/选择/代价表、主线承诺检查、3处最高优先级修复、未来10章钩子方向、1段改写示范。72小时内交付。
+
+这是结构诊断，不是逐句润色，也不包含整本代写。
 
 请直接发送：
 1. 作品题材；
 2. 当前字数；
 3. 目标平台；
-4. 你认为第一章最严重的两个问题。`,
-  rescue: `30章抢救包 · ¥899
+4. 你认为前三章最严重的三个问题；
+5. 作品是否为原创或已获授权。`,
+  chapter10: `10章追踪审计 · ¥999
 
-适合：前3万字有数据，但主线散、人物动机反复、更新越写越吃力。
+适合：开篇可以，但第5—10章开始重复、支线变多或追读动力下降的连载。
 
-交付：30章结构重构、人物目标与秘密清单、连续性台账、3处关键节点改写、15个章尾钩子。
+交付：10章主线与支线节奏图、人物目标与秘密表、连续性台账、5/10章回报点检查、15个后续钩子、1次60分钟沟通。
 
-请提供前三章或一万字样章、现有大纲，以及最困扰你的三个问题。`,
-  global: `出海试读包 · ¥1999
+请提供前10章或三万字样章、现有大纲，以及最困扰你的三个问题。`,
+  rebuild: `30章结构重构 · ¥2,999
 
-适合：原创仙侠、权谋、悬疑项目测试英文读者反馈。
+适合：已有前三万字，主线发散、角色动机反复，或需要重新规划下一阶段的连载。
 
-交付：8个英文书名、3版英文简介、20个平台标签、3000词英文试读、文化名词处理说明。
+交付：30章主线与支线重构、角色目标与信息差矩阵、连续性台账、3处关键节点改写、20个章尾钩子、1次90分钟沟通。
 
-只接原创或有明确授权的作品。`
+请提供前三章、当前大纲、目标字数和计划更新时间。只接原创或有明确授权的作品。`
 };
 
 const offersEn = {
-  first: `First-Chapter Triage · ¥199
+  chapter5: `Chapter Drop Audit · $99
 
-For openings that explain the world before creating a reason to keep reading.
+Founding rate for the first 5 projects; the regular price is $149.
 
-You receive a one-page diagnosis, three opening strategies, one 300–500 word rewrite sample, and five chapter-end hooks.
+For the first 3–5 chapters that readers open but do not continue, or when you know something is slow but not what to fix first.
+
+You receive a chapter-by-chapter drop-off diagnosis, a goal/obstacle/choice/cost table, main-promise check, three priority repairs, ten future hook directions, and one rewritten sample. Delivered within 72 hours.
+
+This is structural diagnosis, not line editing or a full manuscript rewrite.
 
 Send:
 1. genre;
 2. current word count;
 3. target platform;
-4. the two biggest problems in chapter 1.`,
-  rescue: `30-Chapter Rescue · ¥899
+4. the three biggest problems in the first three chapters;
+5. confirmation that the work is original or authorized.`,
+  chapter10: `10-Chapter Arc Audit · $199
 
-For drafts with potential but a scattered middle, unstable motives, or update fatigue.
+For serials that start well but repeat, split into too many subplots, or lose momentum between chapters 5 and 10.
 
-You receive a 30-chapter structural map, character motive and secret sheet, continuity ledger, three pivotal scene rewrites, and 15 hooks.
+You receive a 10-chapter pace map, character motive and secret sheet, continuity ledger, payoff check at chapters 5 and 10, 15 future hooks, and one 60-minute call.
 
-Send the first three chapters or a 10,000-word sample, plus a current outline and your three biggest problems.`,
-  global: `English Sample Pack · ¥1,999
+Send the first 10 chapters or a 30,000-word sample, the current outline, and your three biggest problems.`,
+  rebuild: `30-Chapter Story Rebuild · $499
 
-For original Chinese fantasy, political, or mystery fiction testing an English readership.
+For drafts with 30,000+ words where the main arc scatters, motives keep changing, or the next stage needs a new plan.
 
-You receive eight title directions, three blurbs, 20 platform tags, a 3,000-word English sample, and cultural terminology notes.
+You receive a rebuilt 30-chapter main and side arc, character motive and information-gap matrix, continuity ledger, three pivotal scene rewrites, 20 chapter hooks, and one 90-minute call.
 
-Original or authorized work only.`
+Send the first three chapters, current outline, target length, and publishing schedule. Original or authorized work only.`
 };
 
 const auditZh = `免费单点诊断
@@ -184,6 +194,12 @@ Answer these five questions:
 
 Send the first and latest chapter (about 1,000 words each), genre, and target platform.
 I will return one concrete structural problem. No payment or email list required.`;
+
+const offerAliases = {
+  first: 'chapter5',
+  rescue: 'chapter10',
+  global: 'rebuild'
+};
 
 async function call(method, body) {
   const response = await fetch(`${api}/${method}`, {
@@ -219,19 +235,19 @@ async function handleUpdate(update) {
         chat_id: query.message.chat.id,
         text: english ? `How it works:
 
-1. Send a sample chapter and your main problems.
-2. I reply within 48 hours on fit.
+1. Choose the audit tier and send the requested chapters or public links.
+2. I confirm fit, scope, and the exact deliverables within 24 hours.
 3. A 50% deposit reserves the slot.
-4. Review staged work; receive final files after the balance is paid.
+4. Review the diagnosis and priority repairs; receive the final files after the balance is paid.
 
-No promises of acceptance, ranking, traffic, or income. Pirated and unauthorized work is rejected.` : `流程：
+No promises of acceptance, ranking, traffic, or income. Do not send passwords, identity documents, or payment details. Pirated and unauthorized work is rejected.` : `流程：
 
-1. 提交样章与问题；
-2. 48小时内回复是否适合接单；
+1. 选择诊断层级，提交所需章节或公开链接；
+2. 24小时内确认是否适合、交付范围与文件清单；
 3. 确认范围后支付50%定金；
-4. 阶段交付，尾款结清后交付源文件。
+4. 审核诊断与优先修复，尾款结清后交付最终文件。
 
-不承诺签约、榜单、流量或收益，也不接盗版续写和无授权商用项目。`,
+不承诺签约、榜单、流量或收益。请勿发送身份证、银行卡、平台密码等敏感信息；不接盗版续写和无授权商用项目。`,
         reply_markup: english ? menuEn : menu
       });
       return;
@@ -247,7 +263,8 @@ No promises of acceptance, ranking, traffic, or income. Pirated and unauthorized
       return;
     }
 
-    const offerKey = String(query.data).replace('offer:', '');
+    const rawOfferKey = String(query.data).replace('offer:', '');
+    const offerKey = offerAliases[rawOfferKey] || rawOfferKey;
     await call('answerCallbackQuery', { callback_query_id: query.id });
     await call('sendMessage', {
       chat_id: query.message.chat.id,
@@ -267,22 +284,28 @@ No promises of acceptance, ranking, traffic, or income. Pirated and unauthorized
       chat_id: message.chat.id,
       text: english ? `Welcome to Inkline Story Lab.
 
-We diagnose where serialized fiction loses momentum, rebuild 30-chapter arcs, and prepare English sample chapters.
+We diagnose why readers leave in the first 3–5 chapters, then show the three fixes most likely to change it.
+
+Start with the $99 Chapter Drop Audit. No full-book rewrite and no ranking, acceptance, traffic, or income guarantees.
 
 Send:
 — genre and target platform
 — current word count
 — your three biggest problems
-— desired delivery date
+— whether the work is original or authorized
 
 Never send passwords, identity documents, payment details, or platform credentials.` : `欢迎来到墨澜故事工坊。
 
-先选一个最接近你的问题。也可以直接发送项目概况：
+我们先判断读者为什么在前三至五章离开，再给出最优先的三处修复。
+
+建议从 ¥499 的前5章读者流失诊断开始。不包含整本代写，也不承诺签约、榜单、流量或收益。
+
+也可以直接发送项目概况：
 
 — 题材与目标平台
 — 当前字数
 — 最严重的三个问题
-— 期望完成时间
+— 作品是否为原创或已获授权
 
 请勿发送身份证、银行卡、平台密码等敏感信息。`,
       reply_markup: english ? menuEn : menu

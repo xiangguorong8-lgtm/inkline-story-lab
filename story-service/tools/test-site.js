@@ -20,7 +20,7 @@ const { chromium } = require(
 
     await page.fill('input[name="name"]', '演示作者');
     await page.fill('input[name="contact"]', '@demo_writer');
-    await page.selectOption('select[name="service"]', { label: '30章抢救包' });
+    await page.selectOption('select[name="service"]', { label: '前5章读者流失诊断' });
     await page.fill('input[name="genre"]', '女性向仙侠权谋');
     await page.fill('input[name="words"]', '38000');
     await page.fill('input[name="deadline"]', '2026-12-20');
@@ -57,7 +57,7 @@ const { chromium } = require(
     console.log(JSON.stringify({
       desktopMetrics,
       mobileMetrics,
-      briefGenerated: brief.includes('【网文服务咨询】') && brief.includes('30章抢救包'),
+      briefGenerated: brief.includes('【网文服务咨询】') && brief.includes('前5章读者流失诊断'),
       briefLength: brief.length,
       telegramHref,
       errors
