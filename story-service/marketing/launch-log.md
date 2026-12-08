@@ -21,6 +21,19 @@
 - 英文服务页：https://xiangguorong8-lgtm.github.io/inkline-story-lab/en/
 - 社区专业回复：https://x.com/xiangyuanyong19/status/2130024289852424637
 
+### Chapter Drop Audit 首发
+
+- 类型：新产品首发
+- 状态：用户已手动发布；账号随后展示 Graduated Access 提示
+- 帖子链接：待补充
+- 已知限制：内容进入搜索和趋势的曝光有限；向非互关用户发送私信可能被过滤
+
+> A serial rarely dies because chapter 3 is "slow."
+>
+> It dies because chapter 1 makes a promise, chapter 2 delays it, and chapter 3 adds a new promise before paying off the first.
+>
+> The Chapter Drop Audit shows why readers stop, 3 priority fixes, and 10 future hooks.
+
 ### 发布内容
 
 > Most web novels don't die at chapter 1. They die around chapter 20—when every chapter explains the stakes, but nobody makes an irreversible choice.
