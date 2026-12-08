@@ -4,15 +4,63 @@
 
 I will diagnose why readers drop your serial in the first five chapters
 
+## Fiverr 三档套餐
+
+### Basic · Opening Diagnosis · $39 / ¥299
+
+- 第一章，最多 5,000 英文词。
+- 48–72 小时交付。
+- 3 处优先修复。
+- 3 个未来章尾钩子方向。
+- 1 段简短诊断摘要。
+
+用途：降低新店无评价时的首单风险。不得用低价套餐替代完整诊断的边界。
+
+### Standard · Chapter Drop Audit · $99 / ¥499
+
+- 前 3–5 章，最多 15,000 英文词。
+- 72 小时交付，从资料齐全后开始计时。
+- 逐章读者流失判断。
+- 目标、阻力、选择、代价表。
+- 3 处最高优先级修复。
+- 10 个未来章尾钩子方向。
+- 1 段改写示范。
+
+### Premium · Serial Arc Audit · $199 / ¥999
+
+- 前 10 章。
+- 10 章节奏与兑现地图。
+- 人物动机和信息差矩阵。
+- 连续性台账。
+- 15 个未来章尾钩子。
+- 一次 60 分钟沟通。
+
+Fiverr 标题、首图、标签必须围绕 `LitRPG`、`Progression Fantasy`、`Royal Road`、`web serial` 和 `chapter feedback`，不要只写宽泛的 “book editor”。
+
 ## Fiverr搜索标签
 
 fiction editor, story development, novel outline, book editor, developmental editing
+
+补充高意图标签：LitRPG editor, progression fantasy editor, Royal Road editor, web serial developmental editor, serial fiction feedback
 
 ## 首单描述
 
 You send the first 3–5 chapters and your current outline. I return a chapter-by-chapter drop-off diagnosis, a goal/obstacle/choice/cost table, the three priority structural repairs, ten future hook directions, and one rewritten sample.
 
 This is a structural diagnosis, not proofreading or a full manuscript rewrite. I do not promise rankings, sales, or platform acceptance.
+
+## 新店首单版描述
+
+I will diagnose why readers drop your first chapter and identify the three structural fixes to test next. Send one chapter of up to 5,000 English words and state your target platform and reader. You receive a concise diagnosis, three priority repairs, and three future hook directions within 48–72 hours.
+
+This is a focused story diagnosis—not line editing, a full manuscript rewrite, or a promise of rankings, sales, platform acceptance, or income.
+
+## 发布顺序
+
+1. 先上新店基本档，取得第一笔真实订单和评价。
+2. 再把完整 Chapter Drop Audit 放在 Standard；不要用虚假限时名额。
+3. Premium 必须等交付时间与沟通档期稳定后再开。
+4. 所有订单先确认原创或明确商业授权。
 
 ## Upwork专长简介
 

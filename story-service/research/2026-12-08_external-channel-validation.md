@@ -1,0 +1,85 @@
+# External Channel Validation
+
+Date: 2026-12-08
+
+## Current baseline
+
+- X profile: 4 posts, 0 followers.
+- Latest Chapter Drop Audit post: 2 views.
+- Earlier passive-lead post: 11 views.
+- Free worksheet post: 5 views.
+- Telegram bot: verified as `@InklineStoryBot` and API-reachable.
+- Public English site and free worksheet: HTTP 200.
+- Local browser tests passed for the main page, English page, form-to-Telegram path, and 20-question worksheet.
+- No qualified lead file has been created yet.
+
+Conclusion: the offer and pages are technically functional, but there is no acquisition volume. More one-way posts will not solve a zero-distribution account.
+
+## X demand observations
+
+A live search for beta-reader and editor requests on 2026-12-08 found active posts in the previous 24 hours with tens of replies and hundreds of views. Most visible demand was for fan-fiction beta reading, grammar checks, or unpaid reader feedback. These are not ideal paid clients for the current original/authorized-work policy.
+
+A search for paid developmental-editor demand produced mostly editor self-promotion, advice posts, and AI-editor news rather than buyers. One recent relevant market signal was an X account reporting that SFF and LitRPG dominated Audible listening in 2026. This supports the audiobook and progression-fantasy positioning but does not prove demand for a particular freelance gig.
+
+Implication: continue X for public expertise and manual conversations, but do not expect cold posts from a zero-follower account to generate the first sale.
+
+## Fiverr observations
+
+Google search returned a specific and competitive Fiverr cluster around:
+
+- LitRPG
+- GameLit
+- Progression Fantasy
+- Royal Road
+- Scribble Hub
+- beta reading and developmental editing
+
+One sampled new Fiverr gig used three packages:
+
+- 5,004-word opening beta read: approximately $5, one-day delivery.
+- 40,000-word read plus a short structural report: approximately $40, four days.
+- 100,000-word read plus a longer report: approximately $70, seven days.
+
+The sampled seller had no ratings yet. Recommendation cards showed competing sellers with roughly 6 to 339 ratings, demonstrating that marketplace review trust matters.
+
+Implication: a $99 direct offer is defensible only when the scope and expertise are clear. For a first Fiverr listing with no reviews, add a low-risk five-chapter or opening-five-thousand-word entry package.
+
+## Independent editor observations
+
+An independent editor's site explicitly names "web serial writers looking for feedback between chapters or arcs" as a use case. Their comparable story critique accepts up to 5,000 words, normally takes one to two weeks, and advertises a free chapter consultation.
+
+Implication: the web-serial niche is validated, but the expected buyer is cautious. A fast 72-hour promise on 3–5 full chapters may create unnecessary delivery risk and can feel less credible before reviews exist.
+
+## Royal Road observations
+
+Royal Road is a highly relevant channel: forum results explicitly discuss hiring editors, paid positions, free beta reading, and using Fiverr. Search snippets also show that many Royal Road readers are hobbyists who are not prepared to pay and that free feedback is common.
+
+The forum currently presents a Cloudflare verification barrier for automated browsing. Do not bypass it, scrape it, or automate posting. Any Royal Road participation must be manual, account-mediated, and compliant with the current self-promotion rules.
+
+Implication: use Royal Road later for a transparent case study or a genuinely free first-chapter sample, not for bulk outreach.
+
+## Recommended channel order
+
+1. **Fiverr:** create a searchable listing with a low-risk entry package and the stronger three-to-five-chapter audit as an upsell.
+2. **English landing page:** keep as the proof, scope, and sample destination for serious buyers.
+3. **X:** publish one useful idea at a time and manually answer specific craft questions; do not use it as the sole storefront.
+4. **Royal Road:** manual participation only after the current forum rules have been reviewed.
+5. **Reddit:** manual account use only; anonymous/API access was blocked during this audit.
+
+## Proposed first-listing ladder
+
+- **Opening Diagnosis — $39:** one chapter, up to 5,000 words, three priority fixes, three future hook directions, 48–72 hours.
+- **Chapter Drop Audit — $99:** three to five chapters, up to 15,000 words, full drop-off diagnosis, ten hooks, one rewrite sample, 72 hours after full intake.
+- **Serial Arc Audit — $199:** ten chapters, continuity ledger, payoff map, fifteen hooks, and one consultation.
+
+The lower package exists to reduce first-purchase risk, not to replace the core audit.
+
+## Source references
+
+- Fiverr search-result page inspected 2026-12-08.
+- Sampled Fiverr gig: `https://www.fiverr.com/goke_dot/beta-read-litrpg-progression-fantasy-gamelit-royal-road-webnovel-beta-reader`
+- Ian Nytes services: `https://iannytes.com/services.html`
+- Royal Road forum search results surfaced threads about paid editors and beta readers, including thread `163803`.
+- X public search results inspected 2026-12-08.
+
+Marketplace prices and platform policies change; recheck immediately before publishing.
