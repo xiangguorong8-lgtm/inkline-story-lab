@@ -44,7 +44,9 @@ The sampled seller had no ratings yet. Recommendation cards showed competing sel
 
 Implication: a $99 direct offer is defensible only when the scope and expertise are clear. For a first Fiverr listing with no reviews, add a low-risk five-chapter or opening-five-thousand-word entry package.
 
-A narrower query for “Royal Road developmental editor” returned only about six results. A search for “xianxia developmental editor” returned one result. A sample xianxia/wuxia editor offered a $15 opening-story check for 5,000 words in two days, a larger 40,000-word edit, and a full 90,000-word package. Another relevant seller offered a $15 opening-hook edit, a roughly $70 arc edit, and a roughly $150 full-novel edit.
+A narrower query for “Royal Road developmental editor” returned only about six results, while the broader “Royal Road chapter feedback” query returned 54 results dominated by low-priced beta readers. A search for “xianxia developmental editor” returned one result. “Chinese web novel editor” returned 13 results, many of which were translation or MTL-polish services rather than structural serial editors.
+
+A sample xianxia/wuxia editor offered a $15 opening-story check for 5,000 words in two days, a larger 40,000-word edit, and a full 90,000-word package. Another relevant seller offered a $15 opening-hook edit, a roughly $70 arc edit, and a roughly $150 full-novel edit.
 
 Implication: “xianxia/wuxia plus serial chapter drop-off” is the clearest low-competition wedge. The first marketplace offer must still be priced near the observed entry point because the seller has no marketplace reviews.
 

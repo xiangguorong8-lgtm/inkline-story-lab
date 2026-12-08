@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xiangguorong8-lgtm.github.io/inkline-story-lab/sitemap.xml
