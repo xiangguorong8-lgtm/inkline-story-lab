@@ -2,13 +2,13 @@
 
 ## 首发帖
 
-Most web novels don't die at chapter 1.
+A serial usually doesn't lose readers because chapter 3 is “slow.”
 
-They die around chapter 20—when the promise is clear, the conflict is not, and every chapter ends with a conversation instead of a decision.
+It loses them because chapter 1 promised a problem, chapter 2 postponed it, and chapter 3 introduced another promise without paying off the first.
 
-I built a 30-chapter rescue workflow for Chinese web-fiction authors.
+I built the Chapter Drop Audit: a diagnosis of the first 3–5 chapters, the three priority structural repairs, and ten future hook directions.
 
-No “engagement hacks.” Just diagnosis, reversals, and a continuity ledger.
+No full-book rewrite. No “engagement hacks.” Just a clear reason readers stop and what to fix first.
 
 ## 案例帖
 
@@ -24,31 +24,32 @@ No “engagement hacks.” Just diagnosis, reversals, and a continuity ledger.
 
 ## 服务帖
 
-首发3个“30章故事抢救”名额。
+The first 5 Chapter Drop Audits are $99; the regular price is $149.
 
 你提供：
-— 前3万字正文
-— 现有大纲
-— 最困扰的3个问题
+— 前三至五章
+— 当前大纲
+— 目标平台与最困扰的3个问题
 
 我交付：
-— 30章重构
-— 人物动机与信息差清单
-— 连续性台账
-— 3处改写示范
-— 15个章尾钩子
+— 逐章读者流失判断
+— 目标、阻力、选择、代价表
+— 3处最高优先级修复
+— 未来10章钩子方向
+— 1段改写示范
 
-48小时内回复是否适合接单。不适合会直接说明。
+72小时内交付。只接原创或已获授权的作品，不包含整本代写，也不承诺签约、榜单、流量或收益。
 
-## 私信模板
+## 对公开询问者的回复模板
 
-你好，我看到你在找读者反馈。你目前卡在哪一个环节：开篇留不住人、二十章后主线发散，还是更新速度？
+That sounds like a chapter-level promise problem rather than a prose problem. Which chapter first introduces the main conflict—and what changes irreversibly by the end of it?
 
-如果方便，给我第一章和最新章各1000字，我可以先指出一个最具体的问题，不收费。若需要完整诊断，我再发交付清单和报价。
+If you want a structured pass, my Chapter Drop Audit covers the first 3–5 chapters and returns the three priority repairs. Ask only if that matches what you need.
 
 ## 禁忌
 
 - 不群发同一广告。
+- 不主动私信未公开询问的人。
 - 不承诺签约、收入或流量。
 - 不冒充编辑或平台官方。
 - 不接盗版、洗稿和无授权商用项目。
