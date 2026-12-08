@@ -24,8 +24,10 @@
 ### Chapter Drop Audit 首发
 
 - 类型：新产品首发
-- 状态：用户已手动发布；账号随后展示 Graduated Access 提示
-- 帖子链接：待补充
+- 状态：已发布并确认出现在账号时间线；账号随后展示 Graduated Access 提示
+- 发布时间：2026-12-08 19:35
+- 帖子链接：https://x.com/xiangyuanyong19/status/2130265059154886786
+- 首次查看数据：1 次浏览
 - 已知限制：内容进入搜索和趋势的曝光有限；向非互关用户发送私信可能被过滤
 
 > A serial rarely dies because chapter 3 is "slow."
