@@ -6,7 +6,7 @@ I will diagnose why readers drop your serial in the first five chapters
 
 ## Fiverr 三档套餐
 
-### Basic · Opening Diagnosis · $39 / ¥299
+### Basic · Opening Diagnosis · $19 / ¥139
 
 - 第一章，最多 5,000 英文词。
 - 48–72 小时交付。
@@ -16,9 +16,9 @@ I will diagnose why readers drop your serial in the first five chapters
 
 用途：降低新店无评价时的首单风险。不得用低价套餐替代完整诊断的边界。
 
-### Standard · Chapter Drop Audit · $99 / ¥499
+### Standard · Chapter Drop Audit · $59 / ¥429
 
-- 前 3–5 章，最多 15,000 英文词。
+- 前 3 章，最多 10,000 英文词。
 - 72 小时交付，从资料齐全后开始计时。
 - 逐章读者流失判断。
 - 目标、阻力、选择、代价表。
@@ -26,22 +26,28 @@ I will diagnose why readers drop your serial in the first five chapters
 - 10 个未来章尾钩子方向。
 - 1 段改写示范。
 
-### Premium · Serial Arc Audit · $199 / ¥999
+### Premium · Serial Arc Audit · $119 / ¥849
 
-- 前 10 章。
-- 10 章节奏与兑现地图。
-- 人物动机和信息差矩阵。
-- 连续性台账。
-- 15 个未来章尾钩子。
-- 一次 60 分钟沟通。
+- 前 5 章，最多 15,000 英文词。
+- 5 章节奏与兑现地图。
+- 人物动机与信息差简表。
+- 连续性初检。
+- 10 个未来章尾钩子。
+- 一次 30 分钟沟通。
 
-Fiverr 标题、首图、标签必须围绕 `LitRPG`、`Progression Fantasy`、`Royal Road`、`web serial` 和 `chapter feedback`，不要只写宽泛的 “book editor”。
+首月以获取真实评价为目标，不做虚假限时折扣。若交付耗时超过 4 小时或咨询质量过低，立即停止低价档并重新评估。
+
+Fiverr 标题、首图、标签必须围绕 `xianxia`、`wuxia`、`LitRPG`、`Progression Fantasy`、`Royal Road`、`web serial` 和 `chapter feedback`，不要只写宽泛的 “book editor”。
+
+优先标题：
+
+> I will audit your xianxia, wuxia, LitRPG, or Royal Road chapter for reader drop-off
 
 ## Fiverr搜索标签
 
 fiction editor, story development, novel outline, book editor, developmental editing
 
-补充高意图标签：LitRPG editor, progression fantasy editor, Royal Road editor, web serial developmental editor, serial fiction feedback
+补充高意图标签：xianxia editor, wuxia editor, LitRPG editor, progression fantasy editor, Royal Road editor, web serial developmental editor, serial fiction feedback, chapter hook audit
 
 ## 首单描述
 

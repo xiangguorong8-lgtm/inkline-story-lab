@@ -44,6 +44,10 @@ The sampled seller had no ratings yet. Recommendation cards showed competing sel
 
 Implication: a $99 direct offer is defensible only when the scope and expertise are clear. For a first Fiverr listing with no reviews, add a low-risk five-chapter or opening-five-thousand-word entry package.
 
+A narrower query for “Royal Road developmental editor” returned only about six results. A search for “xianxia developmental editor” returned one result. A sample xianxia/wuxia editor offered a $15 opening-story check for 5,000 words in two days, a larger 40,000-word edit, and a full 90,000-word package. Another relevant seller offered a $15 opening-hook edit, a roughly $70 arc edit, and a roughly $150 full-novel edit.
+
+Implication: “xianxia/wuxia plus serial chapter drop-off” is the clearest low-competition wedge. The first marketplace offer must still be priced near the observed entry point because the seller has no marketplace reviews.
+
 ## Independent editor observations
 
 An independent editor's site explicitly names "web serial writers looking for feedback between chapters or arcs" as a use case. Their comparable story critique accepts up to 5,000 words, normally takes one to two weeks, and advertises a free chapter consultation.
@@ -80,11 +84,11 @@ Implication: do not place the Telegram bot, personal email, GitHub page, or paym
 
 ## Proposed first-listing ladder
 
-- **Opening Diagnosis — $39:** one chapter, up to 5,000 words, three priority fixes, three future hook directions, 48–72 hours.
-- **Chapter Drop Audit — $99:** three to five chapters, up to 15,000 words, full drop-off diagnosis, ten hooks, one rewrite sample, 72 hours after full intake.
-- **Serial Arc Audit — $199:** ten chapters, continuity ledger, payoff map, fifteen hooks, and one consultation.
+- **Opening Diagnosis — $19:** one chapter, up to 5,000 words, three priority fixes, three future hook directions, 48–72 hours.
+- **Chapter Drop Audit — $59:** three chapters, up to 10,000 words, drop-off map, three priority fixes, ten hooks, one rewrite sample, 72 hours after full intake.
+- **Serial Arc Audit — $119:** five chapters, up to 15,000 words, drop-off map, continuity check, ten hooks, one rewrite sample, and one short consultation.
 
-The lower package exists to reduce first-purchase risk, not to replace the core audit.
+The lower package exists to reduce first-purchase risk, not to replace the core audit. Keep the public-site direct offer at $99 if it produces higher-trust conversations; treat the Fiverr ladder as a separate marketplace acquisition experiment.
 
 ## Source references
 
