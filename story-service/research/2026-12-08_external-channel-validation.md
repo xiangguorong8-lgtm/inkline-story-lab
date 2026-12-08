@@ -58,6 +58,18 @@ The forum currently presents a Cloudflare verification barrier for automated bro
 
 Implication: use Royal Road later for a transparent case study or a genuinely free first-chapter sample, not for bulk outreach.
 
+## Fiverr AI-policy check
+
+Fiverr's official 2026 guidance permits AI across service categories when it is responsible, legal, meaningfully supervised, and customized to the buyer. The seller remains accountable for the final work. Generic or unmodified AI output does not meet quality standards, and freelancers must honor a client's explicit request for no AI.
+
+Implication: the listing should ask about AI preferences during intake and state that analysis and recommendations are reviewed and adapted by a human. Never advertise raw automated reports as professional editing.
+
+## Fiverr off-platform and profile rules
+
+Fiverr's official policy requires buyers and sellers to keep communication on Fiverr until an order has been placed, and all payments must stay on Fiverr. Violations can lead to warnings, suspension, or loss of buyer/seller protection. The platform also requires a genuine profile photo and prohibits AI-generated avatars.
+
+Implication: do not place the Telegram bot, personal email, GitHub page, or payment details in a Fiverr listing or pre-order message. The website can remain a public portfolio elsewhere, but the Fiverr transaction and pre-order conversation must follow Fiverr's rules. 向 will need to decide whether they are willing to use a genuine profile photo before the marketplace step.
+
 ## Recommended channel order
 
 1. **Fiverr:** create a searchable listing with a low-risk entry package and the stronger three-to-five-chapter audit as an upsell.
@@ -81,5 +93,7 @@ The lower package exists to reduce first-purchase risk, not to replace the core 
 - Ian Nytes services: `https://iannytes.com/services.html`
 - Royal Road forum search results surfaced threads about paid editors and beta readers, including thread `163803`.
 - X public search results inspected 2026-12-08.
+- Fiverr AI guidance: `https://help.fiverr.com/hc/en-us/articles/34998793899665-Using-AI-on-Fiverr-Guidelines-for-freelancers-and-clients`
+- Fiverr off-platform policy: `https://help.fiverr.com/hc/en-us/articles/12792122691601-Stay-protected-Fiverr-s-off-platform-policy`
 
 Marketplace prices and platform policies change; recheck immediately before publishing.

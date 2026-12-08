@@ -61,6 +61,20 @@ This is a focused story diagnosis—not line editing, a full manuscript rewrite,
 2. 再把完整 Chapter Drop Audit 放在 Standard；不要用虚假限时名额。
 3. Premium 必须等交付时间与沟通档期稳定后再开。
 4. 所有订单先确认原创或明确商业授权。
+5. 接单时询问客户是否接受 AI 辅助。Fiverr 允许 AI 辅助，但要求结果原创、经过人工审核并按客户需求实质修改；不得交付未经编辑的模板化 AI 输出，也不得违背客户明确提出的“不使用 AI”要求。
+6. Fiverr 下单前只能通过站内沟通；不要把 Telegram、邮箱、网站或支付方式发给潜在客户。成交后第三方沟通也必须保留完整订单记录。
+7. 所有付款走 Fiverr，不做站外收款。
+8. 卖家头像必须是本人真实照片，不得使用 AI 生成头像。
+
+## AI 披露 FAQ
+
+**How do you use AI?**
+
+AI may help compare chapters, organize continuity notes, and test alternative structural solutions. I review the manuscript context, make the editorial judgments, and customize every recommendation and rewrite for the project. Ask for a no-AI workflow before ordering and I will confirm whether I can accommodate it.
+
+## Fiverr 站内首轮回复
+
+Thanks for the interest. Please send the genre, target platform, current word count, the first chapter, and the three specific problems you want diagnosed. I will confirm fit and scope here before any order. For privacy and platform safety, please keep all manuscripts and payment on Fiverr.
 
 ## Upwork专长简介
 
