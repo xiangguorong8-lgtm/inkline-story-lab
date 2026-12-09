@@ -76,6 +76,10 @@ let offset = 0;
 const menu = {
   inline_keyboard: [
     [
+      { text: '单章试诊 ¥199', callback_data: 'offer:pilotSingle' },
+      { text: '三章诊断 ¥899', callback_data: 'offer:pilotThree' }
+    ],
+    [
       { text: '前5章流失诊断 ¥499', callback_data: 'offer:chapter5' },
       { text: '10章追踪审计 ¥999', callback_data: 'offer:chapter10' }
     ],
@@ -92,6 +96,10 @@ const menu = {
 const menuEn = {
   inline_keyboard: [
     [
+      { text: 'Opening Pilot · $29', callback_data: 'offer:pilotSingle' },
+      { text: '3-Chapter Pilot · $129', callback_data: 'offer:pilotThree' }
+    ],
+    [
       { text: 'Chapter Drop Audit · $99', callback_data: 'offer:chapter5' },
       { text: '10-chapter Audit · $199', callback_data: 'offer:chapter10' }
     ],
@@ -106,6 +114,24 @@ const menuEn = {
 };
 
 const offers = {
+  pilotSingle: `单章开篇诊断 · ¥199
+
+适合：第一章有人点开，却不知道读者为什么没有继续。
+
+交付：一章（最多5,000字）的三处最高优先级结构修复、3个后续章尾钩子方向、1页诊断摘要，48–72小时内交付。
+
+只接原创或明确授权作品。这是结构诊断，不包含逐句润色；不承诺签约、榜单、流量、平台审核或收益。
+
+请发送：题材、目标平台、当前字数、第一章，以及三个最具体的问题。`,
+  pilotThree: `三章连载诊断 · ¥899
+
+适合：前三章有设定和事件，但追读动力不稳定。
+
+交付：逐章读者流失判断、目标/阻力/选择/代价表、3处优先修复、10个未来钩子方向、1段改写示范，完整资料到齐后72小时内交付。
+
+只接原创或明确授权作品；不包含整本重写，也不承诺签约、榜单、流量、平台审核或收益。
+
+请发送：题材、目标平台、当前字数、前三章，以及三个最具体的问题。`,
   chapter5: `前5章读者流失诊断 · ¥499
 
 首批5单优惠，之后恢复为 ¥799。
@@ -139,6 +165,22 @@ const offers = {
 };
 
 const offersEn = {
+  pilotSingle: `Opening Diagnosis Pilot · $29
+
+For an opening chapter that feels slow, confusing, or emotionally flat.
+
+You receive three priority structural repairs, three future chapter-hook directions, and a one-page diagnostic summary for one chapter up to 5,000 words or Chinese characters. Delivered within 48–72 hours.
+
+Structural diagnosis only. Original or authorized work only. No promises of rankings, sales, platform acceptance, traffic, or income.
+
+Send the genre, target platform, current word count, first chapter, and three specific problems.`,
+  pilotThree: `Three-Chapter Drop Audit Pilot · $129
+
+For an opening arc that introduces a world but does not yet make the next chapter inevitable.
+
+You receive a chapter-by-chapter drop-off diagnosis, goal/obstacle/choice/cost table, three priority repairs, ten future hook directions, and one sample rewrite. Delivered within 72 hours after full intake.
+
+Original or authorized work only. No full-book rewrite and no promises of rankings, sales, platform acceptance, traffic, or income.`,
   chapter5: `Chapter Drop Audit · $99
 
 Founding rate for the first 5 projects; the regular price is $149.
