@@ -38,6 +38,15 @@
 >
 > The Chapter Drop Audit shows why readers stop, 3 priority fixes, and 10 future hooks.
 
+### 2026-12-09 · Cultivation opening post
+
+- 平台：X
+- 类型：创作方法帖，不直接报价
+- 帖子：https://x.com/xiangyuanyong19/status/2130627874852073833
+- 状态：已由用户手动发布并确认链接
+- 内容：修仙/升级流开篇不应先解释完整境界体系；第一章应先给出一个让下一步选择变昂贵的规则。
+- 配售策略：暂不自动回复、不群发；仅在原作者主动提问或出现匹配讨论时，人工使用已批准的 `¥199/¥899` 试点说明。
+
 ### 发布内容
 
 > Most web novels don't die at chapter 1. They die around chapter 20—when every chapter explains the stakes, but nobody makes an irreversible choice.
