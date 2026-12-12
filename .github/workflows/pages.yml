@@ -32,6 +32,9 @@ jobs:
         with:
           path: story-service/site
 
+      - name: Wait for artifact propagation
+        run: sleep 10
+
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
