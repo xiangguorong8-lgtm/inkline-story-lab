@@ -21,7 +21,26 @@ story-service/.env
 story-service/node_modules/
 story-service/tools/cloudflared.exe
 story-service/qa/
+story-service/office-services/
+story-service/marketing/fiverr-launch-status.md
+story-service/marketing/skill-evaluation-*.md
 *.log
+
+# Local project outputs and private operating files
+outputs/
+spreadsheet-build/
+tea-export/
+
+# Downloaded installers and copied browser state
+*.msi
+*.apk
+contest_apply.png
+captcha.png
+default-history-copy
+publish-history-copy
+/$null
+/(\{w
+/(\{width
 
 # OS and editor files
 .DS_Store

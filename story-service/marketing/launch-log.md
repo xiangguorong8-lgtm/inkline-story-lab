@@ -54,3 +54,31 @@
 > I'm documenting how a passive female lead becomes a character readers must follow.
 >
 > #WritingCommunity #WebFiction
+
+## 2026-12-10 · Cliffhanger cost post
+
+- 平台：X
+- 账号：[@xiangyuanyong19](https://x.com/xiangyuanyong19)
+- 状态：用户已确认手动发布；帖子 URL 尚未提供
+- 类型：创作方法帖，不直接报价
+- 操作边界：没有自动点赞、关注、回复、私信或抓取时间线
+
+> A cliffhanger can hide a static chapter.
+>
+> Hide the final line. Ask:
+> - What new constraint appears?
+> - What was sacrificed?
+> - What can the protagonist no longer choose?
+>
+> Withholding an answer creates curiosity. Changing the cost creates momentum.
+
+## 2026-12-11 · Fast pacing vs. momentum
+
+- 平台：X
+- 账号：[@xiangyuanyong19](https://x.com/xiangyuanyong19)
+- 状态：已由用户通过手机发布
+- 帖子链接：https://x.com/xiangyuanyong19/status/2131373752223207699
+- 类型：创作方法帖，不直接报价
+- 主题：事件很多不等于剧情有推进；检查目标、筹码、关系与失败代价是否改变
+- 配套材料：`story-service/marketing/daily/2026-12-11-x-0915.md`
+- 操作边界：没有自动点赞、关注、回复、私信或抓取时间线

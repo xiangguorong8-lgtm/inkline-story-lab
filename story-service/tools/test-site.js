@@ -31,6 +31,7 @@ const { chromium } = require(
     await page.click('button[type="submit"]');
     const brief = await page.locator('#brief-text').inputValue();
     const telegramHref = await page.locator('#telegram-link').getAttribute('href');
+    const caseLinks = await page.locator('a[href="./case/night-ledger.html"]').count();
 
     const desktopMetrics = await page.evaluate(() => ({
       width: window.innerWidth,
@@ -60,6 +61,7 @@ const { chromium } = require(
       briefGenerated: brief.includes('【网文服务咨询】') && brief.includes('前5章读者流失诊断'),
       briefLength: brief.length,
       telegramHref,
+      caseLinks,
       errors
     }, null, 2));
   } finally {

@@ -1,8 +1,34 @@
-# 墨澜故事工坊 · Inkline Story Lab
+# Inkline Story Lab | 墨澜故事工坊
+
+Structural diagnosis for serialized fiction. Inkline Story Lab helps authors
+find why readers stop in the first three to five chapters, then turn the
+diagnosis into a goal, obstacle, choice, and cost map with priority repairs and
+future hooks.
+
+The service focuses on xianxia, wuxia, LitRPG, progression fantasy, Royal Road
+serials, and other web-fiction formats. Work is limited to original or clearly
+authorized manuscripts. No ranking, traffic, acceptance, or income is promised.
+
+## Public pages
+
+- English offer: https://xiangguorong8-lgtm.github.io/inkline-story-lab/en/
+- Free chapter-drop checklist: https://xiangguorong8-lgtm.github.io/inkline-story-lab/story-audit-checklist.html
+- Original before-and-after case: https://xiangguorong8-lgtm.github.io/inkline-story-lab/case/night-ledger.html
+- Launch pilots: https://xiangguorong8-lgtm.github.io/inkline-story-lab/pilot/
+- Active Fiverr listing: https://www.fiverr.com/s/p3l6ppl
+
+## Chinese-language service
 
 面向连载作者的前三至五章读者流失诊断、十章追踪审计和三十章结构重构。
 
-固定页面：https://xiangguorong8-lgtm.github.io/inkline-story-lab/
+固定入口：
+
+- 中文首页：https://xiangguorong8-lgtm.github.io/inkline-story-lab/
+- English landing page: https://xiangguorong8-lgtm.github.io/inkline-story-lab/en/
+- Free chapter-drop checklist: https://xiangguorong8-lgtm.github.io/inkline-story-lab/story-audit-checklist.html
+- Original diagnosis case: https://xiangguorong8-lgtm.github.io/inkline-story-lab/case/night-ledger.html
+- Pilot offer: https://xiangguorong8-lgtm.github.io/inkline-story-lab/pilot/
+- Active Fiverr listing: https://www.fiverr.com/s/p3l6ppl
 
 Telegram：https://t.me/InklineStoryBot
 

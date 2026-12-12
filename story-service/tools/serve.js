@@ -17,7 +17,9 @@ const types = {
 
 http.createServer((request, response) => {
   const requestPath = decodeURIComponent((request.url || '/').split('?')[0]);
-  const normalized = requestPath === '/' ? '/index.html' : requestPath;
+  const normalized = requestPath.endsWith('/')
+    ? `${requestPath}index.html`
+    : requestPath;
   const target = path.resolve(root, `.${normalized}`);
 
   if (!target.startsWith(root)) {

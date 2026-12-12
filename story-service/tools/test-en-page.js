@@ -27,6 +27,8 @@ const { chromium } = require(
       serviceCards: await page.locator('.offer-card').count(),
       telegramLinks: await page.locator('a[href="https://t.me/InklineStoryBot"]').count(),
       auditLinks: await page.locator('a[href="../story-audit-checklist.html"]').count(),
+      fiverrLinks: await page.locator('a[href="https://www.fiverr.com/s/p3l6ppl"]').count(),
+      caseLinks: await page.locator('a[href="../case/night-ledger.html"]').count(),
       desktop,
       mobile
     }, null, 2));
